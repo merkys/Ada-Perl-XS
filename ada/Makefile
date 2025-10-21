@@ -1,6 +1,6 @@
-all: hello.a
+all: libhello.a
 
-hello.a: hello.o b~hello.o
+libhello.a: hello.o b~hello.o
 	ar rcs $@ $^
 
 hello.o: hello.adb hello.ads

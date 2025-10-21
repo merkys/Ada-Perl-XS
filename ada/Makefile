@@ -4,10 +4,10 @@ libhello.a: hello.o b~hello.o
 	ar rcs $@ $^
 
 hello.o: hello.adb hello.ads
-	gnatmake -c -o $@ $<
+	gnatmake -fPIC -c -o $@ $<
 
 b~hello.o: b~hello.adb b~hello.ads
-	gnatmake -c -o $@ $<
+	gnatmake -fPIC -c -o $@ $<
 
 b~hello.adb: hello.ali
 	gnatbind -n $<

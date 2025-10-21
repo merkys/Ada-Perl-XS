@@ -11,5 +11,5 @@ MODULE = MyAdaModule        PACKAGE = MyAdaModule
 void say_hello()
     CODE:
         adainit();
-        hello();
+        _ada_hello();
         adafinal();
